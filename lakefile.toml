@@ -1,0 +1,10 @@
+name = "fun-lean"
+version = "0.1.0"
+defaultTargets = ["fun-lean"]
+
+[[lean_lib]]
+name = "FunLean"
+
+[[lean_exe]]
+name = "fun-lean"
+root = "Main"

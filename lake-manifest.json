@@ -1,0 +1,6 @@
+{"version": "1.3.0",
+ "packagesDir": ".lake/packages",
+ "packages": [],
+ "name": "«fun-lean»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}
